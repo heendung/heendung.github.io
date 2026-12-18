@@ -17,4 +17,4 @@ work: true # includes a list of works
 ---
 
 <br>
-I am a Research Scientist at <a href="https://research.adobe.com/">Adobe Research</a>. I earned my Ph.D. in Computer Science and Engineering from The Ohio State University, advised by [Wei-Lun (Harry) Chao](https://sites.google.com/view/wei-lun-harry-chao/). My research interests include **Computer-Using Agent** and **Generative UI / Code Generation**. Feel free to reach out at [jkil@adobe.com](mailto:jkil@adobe.com) for collaborations and internships.
+I am a Research Scientist at <a href="https://research.adobe.com/">Adobe Research</a>. I earned my Ph.D. in Computer Science and Engineering from The Ohio State University, advised by [Wei-Lun (Harry) Chao](https://sites.google.com/view/wei-lun-harry-chao/). My research interests include **Computer Use Agent (CUA)** and **Generative UI / Code Generation**. Feel free to reach out at [jkil@adobe.com](mailto:jkil@adobe.com) for collaborations and internships.
